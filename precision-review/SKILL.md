@@ -173,7 +173,37 @@ already said clearly — quote the rule ID and message verbatim.
 
 ---
 
-## Emma-Native Specific Conventions
+## Project-Specific Conventions (customize this section)
+
+The section below (**Emma-Native Specific Conventions**) is a worked example: it's customized
+to Robert's own homelab project, Emma-Native, and its Nyx AI agent component. It exists to show
+what project-specific conventions look like once captured, not because this skill is meant to
+be Emma-Native-only.
+
+If you're adopting this skill for a different codebase, replace that section with your own
+project's conventions using this template:
+
+```markdown
+## <Your Project Name> Specific Conventions
+
+When reviewing <Your Project Name> code (<major subsystems, e.g. api, workers, cli>), apply
+these additional checks:
+
+**<Subsystem 1>**
+- <standing pattern/convention specific to this subsystem>
+- <standing pattern/convention specific to this subsystem>
+
+**<Subsystem 2>**
+- <standing pattern/convention specific to this subsystem>
+
+**General <language> across the project**
+- <project-wide convention, e.g. logging, error handling, DB access>
+```
+
+Keep entries as concrete, checkable rules (file/module scope, a specific pattern name, a
+specific anti-pattern to flag) — not general best-practice advice a linter would already catch.
+
+### Emma-Native Specific Conventions (example instance)
 
 When reviewing Emma-Native code (gateway, skills, FRANK, Nyx), apply these additional checks:
 
